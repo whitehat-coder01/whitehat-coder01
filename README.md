@@ -25,7 +25,7 @@ Computer Engineering graduate (CGPA **8.38/10**) pursuing a PG Certificate in Bi
 Ambernath, Maharashtra, India · Open to **AI/ML & LLM Engineer** roles
 
 <p>
-  <a href="https://whitehat-coder01.github.io/"><img src="https://img.shields.io/badge/Portfolio-Live%20Site-14b8a6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Portfolio" /></a>
+  <a href="https://whitehat-coder01.github.io/shadow-monarch-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Shadow%20Monarch-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white" alt="Shadow Monarch Portfolio" /></a>
   <a href="mailto:harsh2003jadhav@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/harsh-jadhav-9a4242343"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/whitehat-coder01"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
