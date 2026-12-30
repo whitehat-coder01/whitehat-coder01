@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:2563eb,100:7c3aed&height=190&section=header&text=Harsh%20Jadhav&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineering%20%E2%80%A2%20Analytics%20%E2%80%A2%20Cloud%20%26%20AI%20Systems&descAlignY=60&descSize=17" width="100%" alt="Harsh Rakesh Jadhav — Data Engineering, Analytics, Cloud & AI Systems" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:2563eb,100:7c3aed&height=190&section=header&text=Harsh%20Jadhav&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20LLM%20%26%20RAG%20%E2%80%A2%20Data%20Pipelines%20%E2%80%A2%20AWS&descAlignY=60&descSize=17" width="100%" alt="Harsh Jadhav — AI/ML Engineer, LLM & RAG, Data Pipelines, AWS" />
 </div>
 
 <p align="center">
@@ -7,34 +7,36 @@
   <a href="#product">Projects</a>&nbsp; · &nbsp;
   <a href="#analytics">Analytics</a>&nbsp; · &nbsp;
   <a href="#platform">Tech Stack</a>&nbsp; · &nbsp;
-  <a href="#education">Education</a>&nbsp; · &nbsp;
+  <a href="#training">Training</a>&nbsp; · &nbsp;
+  <a href="#certifications">Certifications</a>&nbsp; · &nbsp;
   <a href="#activity">Activity</a>
 </p>
 
 <div align="center">
 
-<img src="https://github.com/whitehat-coder01.png" width="100" alt="Harsh Rakesh Jadhav" />
+<img src="https://raw.githubusercontent.com/whitehat-coder01/whitehat-coder01/main/assets/avatar.png" width="380" alt="Harsh Jadhav — AI/ML Engineer | Data Engineer" />
 
-### Data Engineering · C-DAC Kharghar — Big Data Analytics
+### AI/ML & Data Engineer · C-DAC Mumbai — PG Certificate in Big Data
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=3B82F6&center=true&vCenter=true&width=720&lines=Building+autonomous+DataOps+and+FinOps+platforms;Engineering+event-driven+AWS+%26+Kafka+pipelines;Turning+raw+datasets+into+validated+analytics;Python+%7C+SQL+%7C+Kafka+%7C+FastAPI+%7C+AWS+%7C+Terraform" alt="Rotating focus: DataOps, FinOps, streaming pipelines, analytics, and cloud tools" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=3B82F6&center=true&vCenter=true&width=720&lines=Transforming+data+into+intelligence;Building+RAG+pipelines%2C+LLM+agents+%26+MLOps+workflows;Engineering+event-driven+AWS+%26+Kafka+data+pipelines;Python+%7C+PyTorch+%7C+LangGraph+%7C+Kafka+%7C+AWS+%7C+Docker" alt="Rotating focus: Transforming data into intelligence, RAG/LLM, AWS & Kafka pipelines" />
 
-I build event-driven data pipelines, streaming telemetry systems, analytics workflows, and AI-powered data platforms—from ingestion and validation to monitoring and cloud infrastructure.
+Computer Engineering graduate (CGPA **8.38/10**) pursuing a PG Certificate in Big Data at C-DAC Mumbai. Hands-on with RAG pipelines, LLM APIs, prompt engineering, transformer fine-tuning, NLP, MLOps, and event-driven data pipelines on AWS.
 
-Navi Mumbai, India
+Ambernath, Maharashtra, India · Open to **AI/ML & LLM Engineer** roles
 
 <p>
   <a href="mailto:harsh2003jadhav@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/harsh-jadhav-9a4242343"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/whitehat-coder01"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/whitehat-coder01/opspilot-ai"><img src="https://img.shields.io/badge/Featured-OpsPilot%20AI-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="OpsPilot AI" /></a>
+  <a href="https://github.com/harsh2003jadhav-art"><img src="https://img.shields.io/badge/GitHub-More%20Repos-4285F4?style=for-the-badge&logo=github&logoColor=white" alt="More GitHub repositories" /></a>
 </p>
 
-<img src="https://img.shields.io/badge/Currently%20focused%20on-Data%20Engineering%20%7C%20Streaming%20%7C%20Applied%20AI-0f766e?style=flat-square" alt="Current focus: Data Engineering, Streaming, Applied AI" />
+<img src="https://img.shields.io/badge/Currently%20focused%20on-AI%2FML%20%26%20LLM%20Engineering%20%7C%20Data%20Pipelines%20%7C%20AWS-0f766e?style=flat-square" alt="Current focus: AI/ML & LLM Engineering, Data Pipelines, AWS" />
 
 </div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,mysql,postgres,dynamodb,aws,kafka,redis,fastapi,flask,react,docker,terraform&perline=8&theme=dark" alt="Python, TypeScript, JavaScript, HTML, CSS, MySQL, PostgreSQL, DynamoDB, AWS, Kafka, Redis, FastAPI, Flask, React, Docker, Terraform" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts,mysql,postgres,mongodb,dynamodb,pytorch,tensorflow,sklearn,fastapi,flask,react,redis,aws,azure,kafka,docker,terraform,linux,bash,git&perline=8&theme=dark" alt="Python, C++, C, JavaScript, TypeScript, MySQL, PostgreSQL, MongoDB, DynamoDB, PyTorch, TensorFlow, Scikit-learn, FastAPI, Flask, React, Redis, AWS, Azure, Kafka, Docker, Terraform, Linux, Bash, Git" />
 </p>
 
 ---
@@ -102,10 +104,10 @@ Navi Mumbai, India
   <th align="center" width="25%">🔬 Explore</th>
 </tr>
 <tr>
-  <td align="center" valign="top">Streaming · ETL · SQL<br/>Data quality</td>
-  <td align="center" valign="top">APIs · Dashboards<br/>Full-stack data apps</td>
-  <td align="center" valign="top">AWS · Kafka · Docker<br/>Terraform</td>
-  <td align="center" valign="top">Multi-agent AI<br/>Applied ML · FinOps</td>
+  <td align="center" valign="top">LLM · RAG · NLP<br/>Streaming ETL</td>
+  <td align="center" valign="top">ML/DL · Agents<br/>APIs & dashboards</td>
+  <td align="center" valign="top">AWS · Kafka · Docker<br/>MLflow · Terraform</td>
+  <td align="center" valign="top">LoRA/PEFT · BERT<br/>DataOps & FinOps</td>
 </tr>
 </table>
 
@@ -115,8 +117,8 @@ Navi Mumbai, India
 <tr>
   <td align="center" width="25%"><h3>10</h3><sub>live API pipelines in OpsPilot AI</sub></td>
   <td align="center" width="25%"><h3>307.5k</h3><sub>loan applications analyzed</sub></td>
+  <td align="center" width="25%"><h3>15k+</h3><sub>IPL rows cleaned (-70% prep time)</sub></td>
   <td align="center" width="25%"><h3>21</h3><sub>passing AWS pipeline tests</sub></td>
-  <td align="center" width="25%"><h3>6</h3><sub>public data & AI repositories</sub></td>
 </tr>
 </table>
 
@@ -172,6 +174,20 @@ Three systems. One job: move data reliably, then prove it.
 <p><a href="https://github.com/whitehat-coder01/Consumer-Lending-Risk-Insights-Through-Data-Driven-Analytics">Source →</a></p>
 </td>
 </tr>
+<tr>
+<td valign="top" width="50%">
+<h3>Zomato & Hotel Sales Analysis</h3>
+<p><sub>EDA & automation · 2025</sub></p>
+<p><strong>Zomato:</strong> Explored 9,500+ restaurant records across 10+ cities (top-5 cuisines; mid-range rated 12% higher than budget).<br/><strong>Hotel Sales:</strong> Cleaned 1,000+ revenue rows, eliminating 15% data inconsistencies and cutting prep time from hours to minutes.</p>
+<p><code>python</code> <code>pandas</code> <code>eda</code></p>
+</td>
+<td valign="top" width="50%">
+<h3>IPL Data Analysis</h3>
+<p><sub>Sports analytics · 2025</sub></p>
+<p>Analyzed 10+ seasons of IPL match data to rank batsmen by runs, strike rate, and consistency (home teams won 58%; field-first won 54%). Automated cleaning across 15,000+ raw match rows, reducing preprocessing time by <strong>70%</strong>.</p>
+<p><code>python</code> <code>pandas</code> <code>matplotlib</code> <code>seaborn</code></p>
+</td>
+</tr>
 </table>
 
 ## Platform
@@ -179,31 +195,52 @@ Three systems. One job: move data reliably, then prove it.
 <table>
 <tr>
 <td valign="top" width="50%">
-<h3>Ingest & transform</h3>
-<p>Python, Apache Kafka, AWS Kinesis, AWS Lambda, Glue PySpark, SQL, and Parquet medallion layers (Bronze/Silver/Gold) with schema validation, deduplication, and event-time watermarking.</p>
+<h3>LLM, GenAI & ML</h3>
+<p>RAG pipelines (chunking, embeddings, vector stores, similarity search), LLM APIs, prompt engineering (zero/few-shot), Transformers, BERT, LoRA/PEFT, NLP, Scikit-learn, XGBoost, Random Forest, SVM, TensorFlow/Keras, PyTorch, CNN, RNN/LSTM, ARIMA, MLflow, and LangGraph.</p>
 </td>
 <td valign="top" width="50%">
-<h3>Stores</h3>
-<p>PostgreSQL (<code>pgvector</code>), MySQL (indexes, triggers, views, stored procedures), Amazon S3, DynamoDB (conditional lease-based idempotency), Amazon Athena, and Redis hot state.</p>
+<h3>Ingest & transform</h3>
+<p>Python, Pandas, NumPy, PySpark, Spark SQL, Apache Kafka, Apache Airflow, Hadoop (HDFS, Hive), AWS Kinesis, AWS Lambda, Glue PySpark, ETL/ELT, data lakes & warehousing, and Snowflake.</p>
 </td>
 </tr>
 <tr>
 <td valign="top" width="50%">
-<h3>Cloud & delivery</h3>
-<p>AWS (<code>ap-south-1</code>), Terraform IaC, Docker Compose, FastAPI, WebSockets, Flask, React 18, TypeScript, Vite, Recharts, and Streamlit dashboards.</p>
+<h3>Stores & BI</h3>
+<p>SQL, PostgreSQL (<code>pgvector</code>), MySQL (indexes, triggers, views, stored procedures), MongoDB, DynamoDB (NoSQL, lease-based idempotency), Redis, Amazon S3, Amazon Athena, Power BI, Tableau, Matplotlib, and Seaborn.</p>
 </td>
 <td valign="top" width="50%">
-<h3>AI, ML & quality</h3>
-<p>LangGraph multi-agent workflows, XGBoost, Scikit-learn, Isolation Forest, PyTest, Moto, Great Expectations, CloudWatch, SNS/SQS, and leak-free 5-fold cross-validation.</p>
+<h3>Cloud, DevOps & quality</h3>
+<p>AWS (Kinesis, Lambda, S3, DynamoDB, Athena, SQS, SNS, CloudWatch, EC2, VPC, Boto3), Azure data services, Terraform IaC, Docker, FastAPI, Flask, React 18, TypeScript, Git/GitHub, Linux/Bash, Pytest, and Moto.</p>
 </td>
 </tr>
 </table>
 
-## Education
+## Training
+
+<table>
+<tr>
+<td valign="top" width="50%">
+<h3>TATA Strive</h3>
+<p><strong>Cybersecurity Analyst Training</strong><br />Jan 2026 – Apr 2026</p>
+<p>Analyzed security logs across 50+ simulated incident scenarios to identify anomalous patterns and produced structured incident documentation to strengthen analytical and risk-assessment workflows.</p>
+</td>
+<td valign="top" width="50%">
+<h3>Leadership & Languages</h3>
+<p><strong>Campus & Community</strong></p>
+<p>Student Council Treasurer · NSS Volunteer (2 years) · ACES Committee Active Member.<br/><strong>Languages:</strong> English, Hindi, Marathi.</p>
+</td>
+</tr>
+</table>
 
 <p>
-<strong>C-DAC Kharghar, Navi Mumbai</strong> — Big Data Analytics (PG-DBDA / PGCP-BDA)<br /><sub>Batch 2026</sub>
+<strong>C-DAC, Mumbai (Kharghar)</strong> — PG Certificate Program in Big Data<br /><sub>Aug 2026 – Present · Also exposed to MongoDB and Azure data services</sub><br /><br />
+<strong>Mumbai University</strong> — B.E. in Computer Engineering, Bharat College of Engineering, Badlapur<br /><sub>Dec 2021 – May 2025 · CGPA: 8.38/10</sub>
 </p>
+
+## Certifications
+
+- **Python Basics** — Coursera
+- **C and C++ Programming** — KLIC, YCMOU · *Scores: 87/100 and 94/100*
 
 ## Activity
 
@@ -226,10 +263,10 @@ Three systems. One job: move data reliably, then prove it.
 
 ## Let's ship
 
-Building data pipelines, streaming systems, and AI-powered analytics.
+Open to **AI/ML & LLM Engineer** roles. Ambernath / Mumbai, India · hybrid / remote.
 
 [**harsh2003jadhav@gmail.com**](mailto:harsh2003jadhav@gmail.com)
 
-<sub>Python · SQL · Kafka · AWS · Terraform · FastAPI · LangGraph</sub>
+<sub>Python Basics (Coursera) · C & C++ Programming (KLIC, YCMOU) · TATA Strive Cybersecurity Analyst Training</sub>
 
 </div>
